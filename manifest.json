@@ -1,0 +1,9 @@
+{
+  "expires_at": 1827240813,
+  "relays": [
+    "https://vntg.duckdns.org",
+    "https://vantage-relay-cqhu.onrender.com"
+  ],
+  "seq": 1,
+  "sig": "WlDA5wfGxxfACVi+BOvFpHpkugrDIii0ab2R6DGjLpoEIpU8YIDHUa8XX/uYdPacB0VYn7YoEKAybLhWS17cAg=="
+}
